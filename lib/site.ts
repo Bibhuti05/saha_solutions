@@ -5,8 +5,8 @@ export const siteConfig = {
   tagline: "AI systems for local business",
   description:
     "Saha Solutions builds custom APIs, AI workflows, and AI agents for small and local businesses—automating busywork and winning back hours with Python, FastAPI, Postgres, n8n, and LangGraph.",
-  // TODO: Replace with your live scheduling link (Cal.com, Calendly, etc.) before launch.
-  bookingUrl: "https://cal.com/saha-solutions/free-automation-audit",
+  // Live scheduling link (Cal ID).
+  bookingUrl: "https://cal.id/saha-solutions",
   // TODO: Replace with your real inbox before launch.
   email: "hello@sahasolutions.com",
   nav: [
