@@ -30,7 +30,6 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Before Launch
 
-- Replace the placeholder `bookingUrl` and `email` in `lib/site.ts`
 - Replace the sample proof metrics and testimonial in `lib/content.ts` with real results
 
 ## Project Structure

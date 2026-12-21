@@ -7,8 +7,8 @@ export const siteConfig = {
     "Saha Solutions builds custom APIs, AI workflows, and AI agents for small and local businesses—automating busywork and winning back hours with Python, FastAPI, Postgres, n8n, and LangGraph.",
   // Live scheduling link (Cal ID).
   bookingUrl: "https://cal.id/saha-solutions",
-  // TODO: Replace with your real inbox before launch.
-  email: "hello@sahasolutions.com",
+  // Live contact inbox.
+  email: "bibhuticodes@gmail.com",
   nav: [
     { label: "Services", href: "/#services" },
     { label: "Use cases", href: "/#use-cases" },
