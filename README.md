@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SAHA SOLUTIONS
+
+Landing page for **SAHA SOLUTIONS** — a software & AI agency building APIs, AI workflows, and AI agents for small and local businesses.
+
+## Features
+
+- Next.js 16 (App Router) + React 19 + Tailwind CSS v4
+- Scroll-scrubbed, 60 fps background video (`components/background/ScrollVideoBackdrop.tsx`) that plays forward on scroll down and reverses on scroll up
+- Green brand palette with the Sansation typeface
+- Sections: hero, trust strip, services, use cases, process, differentiators, proof, stack marquee, FAQ, final CTA
+- Accessible, responsive layout with reduced-motion support
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build |
+| `npm run start` | Serve the production build |
+| `npm run lint` | Run ESLint |
 
-## Learn More
+## Before Launch
 
-To learn more about Next.js, take a look at the following resources:
+- Replace the placeholder `bookingUrl` and `email` in `lib/site.ts`
+- Replace the sample proof metrics and testimonial in `lib/content.ts` with real results
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `app/` — layout, page, global styles, favicon
+- `components/background/` — scroll-scrubbed video backdrop
+- `components/landing/` — landing page sections
+- `components/site/` — header, footer, booking button
+- `components/ui/` — shared layout primitives
+- `lib/` — site config, content, and section data
+- `public/media/` — background video and poster frame
