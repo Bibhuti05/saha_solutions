@@ -5,7 +5,7 @@ Landing page for **SAHA SOLUTIONS** — a software & AI agency building APIs, AI
 ## Features
 
 - Next.js 16 (App Router) + React 19 + Tailwind CSS v4
-- Scroll-scrubbed, 60 fps background video (`components/background/ScrollVideoBackdrop.tsx`) that plays forward on scroll down and reverses on scroll up
+- Scroll-scrubbed, 120 fps background video (`components/background/ScrollVideoBackdrop.tsx`) that plays forward on scroll down and reverses on scroll up
 - Green brand palette with the Sansation typeface
 - Sections: hero, trust strip, services, use cases, process, differentiators, proof, stack marquee, FAQ, final CTA
 - Accessible, responsive layout with reduced-motion support

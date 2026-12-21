@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-const VIDEO_SRC = "/media/workflow-backdrop-60fps.mp4";
+const VIDEO_SRC = "/media/workflow-backdrop-120fps.mp4";
 const POSTER_SRC = "/media/workflow-backdrop-poster.jpg";
 // Stop a hair short of the end so the final frame stays visible.
 const END_PADDING_SECONDS = 0.04;
